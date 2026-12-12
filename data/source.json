@@ -1,0 +1,8 @@
+{
+  "S-0418": {"status": "Enrolled", "program": "Business", "start_term": "Spring 2026", "visa_record_no": "N0000000418"},
+  "S-0533": {"status": "Enrolled", "program": "Business", "start_term": "Fall 2025", "visa_record_no": null},
+  "S-0607": {"status": "Enrolled", "program": "Ministry", "start_term": "Spring 2026", "visa_record_no": "N0000000607"},
+  "S-0714": {"status": "Withdrawn", "program": "Education", "start_term": "Fall 2025", "visa_record_no": null},
+  "S-0822": {"status": "Enrolled", "program": "Business", "start_term": "Spring 2026", "visa_record_no": "N0000000822"},
+  "S-0931": {"status": "Enrolled", "program": "Psychology", "start_term": "Fall 2025", "visa_record_no": null}
+}

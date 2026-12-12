@@ -1,0 +1,8 @@
+{
+  "S-0418": {"status": "Applied", "program": "Business", "start_term": "Spring 2026", "visa_record_no": "N0000000418", "owner": "Admissions", "notes": "called twice"},
+  "S-0533": {"status": "Enrolled", "program": "Business", "start_term": "Fall 2025", "visa_record_no": "", "owner": "Admissions"},
+  "S-0607": {"status": "Enrolled", "program": "Ministry", "start_term": "Spring 2026", "visa_record_no": null, "owner": "Visa team"},
+  "S-0714": {"status": "Enrolled", "program": "Education", "start_term": "Fall 2025", "visa_record_no": null, "owner": "Registrar"},
+  "S-0931": {"status": "Enrolled", "program": "Psychology ", "start_term": "Fall 2025", "visa_record_no": null, "owner": "Admissions"},
+  "S-9999": {"status": "Applied", "program": "Business", "start_term": "Fall 2026", "visa_record_no": null, "owner": "Admissions", "notes": "duplicate entry?"}
+}
